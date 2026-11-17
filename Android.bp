@@ -21080,6 +21080,12 @@ cc_prebuilt_library_shared {
             ],
         },
     },
+    shared_libs: [
+        "libc",
+        "libdl",
+        "liblog",
+        "libm",
+    ],
     compile_multilib: "64",
     prefer: true,
     vendor: true,
